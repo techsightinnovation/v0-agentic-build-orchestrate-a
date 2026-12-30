@@ -42,7 +42,7 @@ const STEPS = [
   {
     num: "03",
     title: "AI Literacy Training",
-    desc: "Bilingual, role-based",
+    desc: "Role-based, hands-on",
     file: "training/curriculum",
     lang: "markdown",
     code: [
@@ -52,7 +52,7 @@ const STEPS = [
       { type: "output", text: "  Module 3 — Tools for your role" },
       { type: "output", text: "  Module 4 — Responsible AI use" },
       { type: "gap" },
-      { type: "success", text: "✓ Delivered in Arabic & English" },
+      { type: "success", text: "✓ Delivered for your team roles" },
     ],
   },
   {

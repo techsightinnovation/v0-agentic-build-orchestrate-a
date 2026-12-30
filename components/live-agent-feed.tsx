@@ -10,7 +10,7 @@ const AGENT_NAMES = [
 
 const TASKS = [
   "Automating invoice capture → ERP",
-  "Drafting bilingual sales proposals",
+  "Drafting sales proposals",
   "Forecasting monthly inventory needs",
   "Triaging inbound customer queries",
   "Reviewing supplier contracts",

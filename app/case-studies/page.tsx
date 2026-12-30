@@ -15,7 +15,7 @@ const CASE_STUDIES = [
       { value: "12h", label: "saved per agent/week" },
     ],
     challenge: "A 40-person real estate brokerage in DIFC was spending 15+ hours per agent per week manually drafting listing copy, qualifying inbound leads, and processing tenancy documents. With a lean operations team, they couldn't scale without hiring 3 more admin staff.",
-    solution: "We deployed Microsoft 365 Copilot for listing drafting and email summarization, connected their CRM to an n8n workflow that automatically qualifies and routes leads by property type and budget, and trained their Arabic-speaking agents on prompt engineering for bilingual listings.",
+    solution: "We deployed Microsoft 365 Copilot for listing drafting and email summarization, connected their CRM to an n8n workflow that automatically qualifies and routes leads by property type and budget, and trained their agents on prompt engineering for listing drafting.",
     results: [
       "Listing turnaround dropped from 3 hours to 45 minutes",
       "Lead response time improved from 2 hours to under 8 minutes",

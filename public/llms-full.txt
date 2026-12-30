@@ -1,0 +1,194 @@
+# Techsight Innovations — full reference
+
+## AI automation for small business in the UAE
+
+Techsight Innovations is an AI company in Sharjah helping UAE small businesses automate lead follow-up, document handling, reporting and customer replies with AI agents and workflow automation. We start with an AI readiness audit, fix one measurable workflow first, then scale what works.
+
+- AI readiness audit and 30-day roadmap before any build
+- WhatsApp, email and CRM lead qualification and follow-up automation
+- Document, quotation and reporting workflows using your existing tools
+- Custom AI apps for SME operations, delivered remotely across the UAE and internationally
+
+### How much does AI automation cost for a small business in the UAE?
+
+It depends on scope. Techsight starts with a paid AI readiness audit (100% upfront in January terms), then quotes implementation as a fixed scope at 60% upfront and 40% on delivery, so you know the total before building.
+
+### Where should a small business start with AI?
+
+Start with one repetitive, revenue-linked workflow: lead follow-up, quotation drafting, or document processing. An audit maps your processes, data and tools, then ranks use cases by return and effort.
+
+### Does Techsight work remotely outside the UAE?
+
+Yes. AI automation and app work is delivered remotely for clients in the UK, USA, Canada and Europe. Techsight is based in Sharjah, UAE, and does not claim a foreign office.
+
+## WhatsApp AI chatbot for business in the UAE
+
+A WhatsApp AI chatbot answers enquiries in seconds, qualifies leads with your questions, books calls or viewings, and hands over to your team when a human is needed. Techsight sets it up on the WhatsApp Business Platform and connects it to your CRM or spreadsheet.
+
+- Instant first reply, 24/7, on WhatsApp and your website
+- Lead qualification questions, budget and timeline capture, routing to sales
+- Appointment booking, reminders and follow-up sequences
+- Human handover with full conversation history
+
+### How do I add a WhatsApp AI chatbot to my business in the UAE?
+
+You need a WhatsApp Business Platform number, Meta business verification, and your FAQs, services and qualification questions. Techsight configures the AI agent, tests it with your team, and connects lead capture to your CRM.
+
+### Will the chatbot replace my staff?
+
+No. It handles first response, qualification and follow-up. Your team takes over qualified or sensitive conversations with the full history visible.
+
+### How long does setup take?
+
+A focused lead-qualification chatbot is typically scoped in days once Meta verification is complete; verification timing is controlled by Meta.
+
+## Microsoft 365 migration in Dubai and the UAE
+
+Techsight migrates small companies in Dubai, Sharjah and across the UAE to Microsoft 365: mailboxes, files, Teams and SharePoint, with SPF, DKIM, DMARC and multi-factor authentication configured so email lands in inboxes, not spam.
+
+- Mailbox and file migration from Google Workspace, Zoho or legacy email
+- SPF, DKIM and DMARC setup to fix business email going to spam
+- MFA, conditional access basics and admin hardening
+- Copilot readiness: licensing, data permissions and staff guidance
+
+### How long does a Microsoft 365 migration take for a small company?
+
+For a typical SME, planning and mailbox migration is scoped in days, with cutover planned to avoid downtime. Exact timing depends on mailbox count and data size.
+
+### Why are my business emails going to spam?
+
+Usually missing or wrong SPF, DKIM or DMARC records, or a new domain with no sending history. Techsight audits and fixes all three records and tests deliverability.
+
+### Can you migrate from Google Workspace to Microsoft 365?
+
+Yes, including mail, calendar, contacts and Drive files, with a cutover plan and post-migration support.
+
+## AI training for employees in the UAE
+
+Techsight trains UAE SME teams to use ChatGPT, Microsoft Copilot and AI automation safely in their real jobs: sales, admin, operations and management, with clear data-handling rules and prompts they keep using after the workshop.
+
+- Role-based workshops for sales, admin, operations and leadership
+- ChatGPT and Microsoft Copilot hands-on practice with your documents
+- Safe-use policy: what staff may and may not put into AI tools
+- Prompt libraries and follow-up clinics after training
+
+### How can a small business train employees to use AI safely?
+
+Combine hands-on role training with a written safe-use policy: approved tools, data rules, and human review for customer-facing output. Techsight delivers both together.
+
+### Is training online or on-site?
+
+Both. Workshops run on-site in Sharjah and Dubai or remotely for teams across the UAE and internationally.
+
+### What do staff need before training?
+
+Access to the AI tools you plan to use, such as Microsoft 365 Copilot or ChatGPT, and examples of their everyday tasks.
+
+## IT support in Sharjah for small business
+
+Techsight Innovations is a Sharjah IT company supporting SMEs with email, networks, backup, security basics and day-to-day IT problems, without enterprise retainers. You deal directly with a senior 3-person team.
+
+- Day-to-day IT support for Sharjah and Dubai SMEs
+- Backup setup and restore testing for ransomware readiness
+- Email, Microsoft 365 and user account administration
+- Network, firewall and Wi-Fi troubleshooting
+
+### What IT support does a small business in Sharjah need?
+
+Reliable email, tested backups, MFA on key accounts, a stable office network, and someone senior to call. Techsight covers these as a bundle or one-off fixes.
+
+### Do you offer IT AMC in Sharjah?
+
+Yes, annual maintenance style support can be scoped for SMEs after an initial audit of your setup.
+
+### How do backups protect against ransomware?
+
+Keep versioned, off-site or immutable backups and test restores. A backup you have never restored is a hope, not a plan.
+
+## CCTV installation in Sharjah and the UAE
+
+Techsight designs and installs CCTV for offices, retail and warehouses in Sharjah and across the UAE: the right cameras in the right places, enough NVR storage for your retention period, and secure remote viewing on your phone.
+
+- Site survey and camera placement plan for offices and warehouses
+- IP cameras, NVR sizing and retention/storage calculation
+- Secure remote viewing setup for owners and managers
+- Network and PoE switching installed with the cameras
+
+### How many CCTV cameras does a warehouse need?
+
+It depends on entry points, aisles, loading areas and blind spots. A site survey maps coverage first, then camera count and storage are sized to your retention requirement.
+
+### How much NVR storage do I need?
+
+Storage depends on camera count, resolution, frame rate and days of retention. Techsight calculates it before quoting so footage is not overwritten early.
+
+### Can I view cameras from my phone?
+
+Yes, secure remote viewing is configured for authorised users, with passwords and access reviewed at handover.
+
+## New office IT setup in the UAE
+
+Opening or moving office in the UAE? Techsight sets up the full stack in one project: internet and firewall, structured network and Wi-Fi, Microsoft 365 email, CCTV, backup and staff accounts, ready for day one.
+
+- Firewall, UniFi network and office Wi-Fi design and installation
+- Microsoft 365, email domains and staff accounts
+- CCTV, access points and meeting-room basics
+- Backup, MFA and security checklist before handover
+
+### What IT setup does a new office in Sharjah or Dubai need?
+
+Internet, firewall, wired network and Wi-Fi, business email, file sharing, backup, CCTV and user accounts with MFA. Techsight scopes and installs these as one bundle.
+
+### Can you set up UniFi networks and firewalls?
+
+Yes, office UniFi Wi-Fi and firewall configuration are core Techsight infrastructure services.
+
+### How early should IT be planned in an office move?
+
+Before fit-out finishes, so cabling, access point positions and camera points are placed correctly the first time.
+
+## ERP software for scrap metal recycling businesses
+
+ScrapOS is Techsight's cloud ERP built for scrap-metal and recycling businesses: material buying, weighbridge-linked entries, yard inventory, sales, invoicing and management reporting, designed around how scrap yards actually work.
+
+- Scrap buying, grading and supplier management
+- Yard inventory by material, lot and location
+- Sales, invoicing and margin reporting
+- Cloud access for owners across sites
+
+### What software do scrap metal recycling businesses use?
+
+Generic ERPs rarely fit weighbridge buying and material grading. ScrapOS is built specifically for scrap and recycling workflows.
+
+### Can ScrapOS handle multiple yards?
+
+Yes, cloud access lets owners and managers see buying, stock and sales across sites.
+
+### How is ScrapOS priced?
+
+Scoped per business after a workflow review, with implementation quoted fixed and January terms of 60% upfront, 40% on delivery.
+
+## Private, self-hosted PDF tools for business
+
+PDFOffice gives your staff 20 PDF tools that run entirely in the browser, so documents are never uploaded to a server. Businesses can run it branded on their own domain or self-hosted inside their network.
+
+- 20 tools: sign, edit, merge, compress, convert, chat with PDF
+- No upload, no sign-up, no watermark on the free tools
+- Branded Cloud: AED 4,900 setup + AED 1,900/year
+- Self-Hosted: AED 12,500 setup + AED 4,500/year; Enterprise by quote
+
+### Is there a PDF tool that does not upload files, for business use?
+
+Yes. PDFOffice runs in the browser, so files stay on the user's device. The business editions add your branding or self-hosting.
+
+### What does PDFOffice for business cost?
+
+Branded Cloud is AED 4,900 setup plus AED 1,900 per year. Self-Hosted is AED 12,500 setup plus AED 4,500 per year. Enterprise is by quote.
+
+### Where can I try PDFOffice?
+
+Free tools are live at pdfoffice.techsightinnovation.com with no sign-up.
+
+## Who is Techsight Innovations?
+
+Techsight Innovations FZE LLC is a 3-person AI and IT infrastructure company in Sharjah Publishing City Free Zone, UAE. Shaikh leads with 28 years of IT infrastructure experience, Mohammed Elahi is the cybersecurity analyst, and Huma Urooj is CFO. Services: AI automation and training, Microsoft 365 migration, IT support, CCTV, office IT setup, ScrapOS ERP and PDFOffice. Contact aadnan@techsightinnovation.com or WhatsApp +971 50 482 7314.

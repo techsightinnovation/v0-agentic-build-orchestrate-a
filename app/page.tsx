@@ -237,7 +237,7 @@ export default function AgenticPage() {
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10h8M8 14h5"/></svg>
               </div>
               <h3 className="text-lg font-light mb-2">Employee AI Literacy Training</h3>
-              <p className="text-sm text-black/45 leading-relaxed">Bilingual Arabic-English programs that upskill your whole team — from front desk to leadership.</p>
+              <p className="text-sm text-black/45 leading-relaxed">Role-based programs that upskill your whole team — from front desk to leadership.</p>
             </BentoCard>
 
             <BentoCard className="col-span-12 md:col-span-4 p-8 min-h-[200px]" delay={200}>
@@ -380,7 +380,7 @@ export default function AgenticPage() {
                   <div className="w-2 h-2 rounded-full bg-emerald-500/80 animate-pulse" />
                   <span className="text-xs text-black/40 tracking-widest">ONGOING SUPPORT</span>
                 </div>
-                <p className="text-sm text-black/45">Bilingual support and quarterly optimization reviews keep your AI delivering after go-live.</p>
+                <p className="text-sm text-black/45">Ongoing support and quarterly optimization reviews keep your AI delivering after go-live.</p>
               </div>
             </div>
           </div>
@@ -409,7 +409,7 @@ export default function AgenticPage() {
               <div className="space-y-4">
                 {[
                   { label: "26+ Years in the GCC", desc: "Deep regional context across ERP, security, and infrastructure" },
-                  { label: "Bilingual Delivery", desc: "Arabic-English training, documentation, and support" },
+                  { label: "SME-First Delivery", desc: "Fixed-scope training, documentation, and support for small teams" },
                   { label: "Responsible AI Governance", desc: "Data privacy, human oversight, and clear usage policies" },
                 ].map((item) => (
                   <div key={item.label} className="flex gap-4">
@@ -424,7 +424,7 @@ export default function AgenticPage() {
 
               {/* Compliance badges — vertical stack */}
               <div className="pt-4 flex flex-col gap-2">
-                {["UAE Data Protection", "GDPR Aligned", "ISO 27001", "Responsible AI"].map((badge) => (
+                {["UAE Data Protection", "Responsible AI", "Human Oversight", "Security Basics"].map((badge) => (
                   <div key={badge} className="flex items-center gap-2 text-xs text-black/25">
                     <span className="w-1 h-1 rounded-full bg-black/25" />
                     {badge}
@@ -549,7 +549,7 @@ export default function AgenticPage() {
                 price: "AED 45K",
                 period: "/project",
                 sub: "Deploy and train",
-                features: ["Everything in Readiness", "Tool deployment (Copilot, etc.)", "Custom workflow automation", "Department pilot rollout", "Bilingual team training", "8-week delivery"],
+                features: ["Everything in Readiness", "Tool deployment (Copilot, etc.)", "Custom workflow automation", "Department pilot rollout", "Team training", "8-week delivery"],
                 highlight: true,
                 delay: 80,
               },
@@ -557,7 +557,7 @@ export default function AgenticPage() {
                 name: "Governance",
                 price: "Custom",
                 sub: "Scale with confidence",
-                features: ["Org-wide rollout", "Ongoing AI support retainer", "Quarterly optimization reviews", "Governance framework", "Priority bilingual support", "Dedicated practice lead"],
+                features: ["Org-wide rollout", "Ongoing AI support retainer", "Quarterly optimization reviews", "Governance framework", "Priority support", "Dedicated practice lead"],
                 delay: 140,
               },
             ].map((plan) => (
@@ -675,14 +675,29 @@ export default function AgenticPage() {
             {[
               { label: "Email",    href: "mailto:aadnan@techsightinnovation.com" },
               { label: "Website",  href: "https://www.techsightinnovation.com" },
-              { label: "LinkedIn", href: "#" },
+              { label: "LinkedIn", href: "https://www.linkedin.com/company/techsight-innovations" },
             ].map(l => (
               <a key={l.label} href={l.href} className="text-xs text-black/25 hover:text-black/55 transition-colors tracking-widest">{l.label}</a>
             ))}
           </div>
         </div>
+        <div className="max-w-6xl mx-auto mt-8 pt-6 border-t border-black/[0.04] flex flex-wrap gap-x-6 gap-y-2">
+          {[
+            { label: "AI Automation UAE", href: "/ai-automation-uae" },
+            { label: "WhatsApp AI Chatbot UAE", href: "/whatsapp-ai-chatbot-uae" },
+            { label: "Microsoft 365 Migration UAE", href: "/microsoft-365-migration-uae" },
+            { label: "AI Training UAE", href: "/ai-training-uae" },
+            { label: "IT Support Sharjah", href: "/it-support-sharjah" },
+            { label: "CCTV Installation UAE", href: "/cctv-installation-uae" },
+            { label: "Office IT Setup UAE", href: "/office-it-setup-uae" },
+            { label: "Scrap Metal ERP", href: "/scrap-metal-erp" },
+            { label: "PDFOffice for Business", href: "/pdfoffice" },
+          ].map((l) => (
+            <Link key={l.href} href={l.href} className="text-xs text-black/35 hover:text-black/70 transition-colors tracking-widest">{l.label}</Link>
+          ))}
+        </div>
         <div className="max-w-6xl mx-auto mt-8 pt-6 border-t border-black/[0.04]">
-          <span className="text-xs text-black/20">© 2025 TechSight Innovations FZE LLC. Empowering Technology. Securing the Future.</span>
+          <span className="text-xs text-black/20">© 2026 TechSight Innovations FZE LLC, Sharjah, UAE. We are an AI company and 80% of our work is done by AI — even this site update was prepared by our AI agent.</span>
         </div>
       </footer>
     </div>
