@@ -2,7 +2,7 @@
 
 ## AI automation for small business in the UAE
 
-Techsight Innovations is an AI company in Sharjah helping UAE small businesses automate lead follow-up, document handling, reporting and customer replies with AI agents and workflow automation. We start with an AI readiness audit, fix one measurable workflow first, then scale what works.
+Techsight Innovations is an AI company in UAE helping UAE small businesses automate lead follow-up, document handling, reporting and customer replies with AI agents and workflow automation. We start with an AI readiness audit, fix one measurable workflow first, then scale what works.
 
 - AI readiness audit and 30-day roadmap before any build
 - WhatsApp, email and CRM lead qualification and follow-up automation
@@ -105,7 +105,7 @@ Yes, annual maintenance style support can be scoped for SMEs after an initial au
 
 Keep versioned, off-site or immutable backups and test restores. A backup you have never restored is a hope, not a plan.
 
-## CCTV installation in Sharjah and the UAE
+## CCTV installation in the UAE
 
 Techsight designs and installs CCTV for offices, retail and warehouses in Sharjah and across the UAE: the right cameras in the right places, enough NVR storage for your retention period, and secure remote viewing on your phone.
 

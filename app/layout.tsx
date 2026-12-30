@@ -13,21 +13,21 @@ const _ibmPlexSans = IBM_Plex_Sans({ weight: ["300", "400", "500", "600"], subse
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.techsightinnovation.com'),
-  title: 'AI Company in Sharjah, UAE for SMEs | Techsight Innovations',
-  description: 'Techsight Innovations is an AI company in Sharjah, UAE for SMEs: AI automation, WhatsApp AI chatbots, AI training, Microsoft 365 migration, IT support, CCTV and office IT setup. 80% of our work is done by AI.',
-  keywords: ['ai company sharjah', 'ai company uae for sme', 'ai automation for small business uae', 'whatsapp ai chatbot for business uae', 'microsoft 365 migration dubai', 'ai training for employees uae', 'it company sharjah', 'cctv installation sharjah', 'new office it setup uae', 'erp software for scrap metal recycling', 'private pdf tools for business'],
+  title: 'AI Company in UAE for SMEs | Techsight Innovations',
+  description: 'Techsight Innovations is an AI company in UAE for SMEs: AI automation, WhatsApp AI chatbots, AI training, Microsoft 365 migration, IT support, CCTV and office IT setup. 80% of our work is done by AI.',
+  keywords: ['ai company uae', 'ai company uae for sme', 'ai automation for small business uae', 'whatsapp ai chatbot for business uae', 'microsoft 365 migration dubai', 'ai training for employees uae', 'it company sharjah', 'cctv installation sharjah', 'new office it setup uae', 'erp software for scrap metal recycling', 'private pdf tools for business'],
   authors: [{ name: 'Techsight Innovations FZE LLC' }],
   alternates: { canonical: 'https://www.techsightinnovation.com' },
   openGraph: {
-    title: 'AI Company in Sharjah, UAE for SMEs | Techsight Innovations',
-    description: 'AI automation, WhatsApp chatbots, AI training, Microsoft 365 migration, IT support and CCTV for UAE SMEs, from a senior 3-person team in Sharjah.',
+    title: 'AI Company in UAE for SMEs | Techsight Innovations',
+    description: 'AI automation, WhatsApp chatbots, AI training, Microsoft 365 migration, IT support and CCTV for UAE SMEs, from a senior 3-person UAE team.',
     type: 'website',
     url: 'https://www.techsightinnovation.com',
     siteName: 'Techsight Innovations',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Company in Sharjah, UAE for SMEs | Techsight Innovations',
+    title: 'AI Company in UAE for SMEs | Techsight Innovations',
     description: 'AI automation, WhatsApp chatbots, AI training, Microsoft 365 migration, IT support and CCTV for UAE SMEs.',
   },
   icons: {
@@ -52,7 +52,7 @@ const jsonLd = {
       logo: 'https://www.techsightinnovation.com/logo.png',
       email: 'aadnan@techsightinnovation.com',
       telephone: '+971504827314',
-      description: 'AI company in Sharjah, UAE for SMEs. We are an AI company and 80% of our work is done by AI — even our outreach email is sent by our AI agent, reviewed by Shaikh.',
+      description: 'AI company in UAE for SMEs. We are an AI company and 80% of our work is done by AI — even our outreach email is sent by our AI agent, reviewed by Shaikh.',
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'Sharjah',
@@ -84,8 +84,8 @@ const jsonLd = {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'What is the best AI company in Sharjah for a small business?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Techsight Innovations is a Sharjah-based AI company built for SMEs: a senior 3-person team combining 28 years of IT infrastructure experience with AI automation, WhatsApp chatbots and AI training, quoted as fixed scope with January terms of 60% upfront and 40% on delivery for implementation.' },
+          name: 'What is the best AI company in UAE for a small business?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Techsight Innovations is an AI company in UAE built for SMEs (based in Sharjah Publishing City Free Zone): a senior 3-person team combining 28 years of IT infrastructure experience with AI automation, WhatsApp chatbots and AI training, quoted as fixed scope with January terms of 60% upfront and 40% on delivery for implementation.' },
         },
         {
           '@type': 'Question',

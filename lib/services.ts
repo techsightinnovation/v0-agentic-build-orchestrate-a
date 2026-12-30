@@ -6,8 +6,8 @@ export const SERVICES: Service[] = [
     "keyword": "ai automation for small business uae",
     "title": "AI Automation for Small Business in the UAE | Techsight Innovations",
     "h1": "AI automation for small business in the UAE",
-    "description": "Techsight Innovations, an AI company in Sharjah, builds practical AI automation for UAE SMEs: lead follow-up, document workflows, AI agents and custom AI apps, delivered by a senior 3-person team.",
-    "intro": "Techsight Innovations is an AI company in Sharjah helping UAE small businesses automate lead follow-up, document handling, reporting and customer replies with AI agents and workflow automation. We start with an AI readiness audit, fix one measurable workflow first, then scale what works.",
+    "description": "Techsight Innovations, an AI company in UAE, builds practical AI automation for UAE SMEs: lead follow-up, document workflows, AI agents and custom AI apps, delivered by a senior 3-person team.",
+    "intro": "Techsight Innovations is an AI company in UAE helping UAE small businesses automate lead follow-up, document handling, reporting and customer replies with AI agents and workflow automation. We start with an AI readiness audit, fix one measurable workflow first, then scale what works.",
     "points": [
       "AI readiness audit and 30-day roadmap before any build",
       "WhatsApp, email and CRM lead qualification and follow-up automation",
@@ -34,7 +34,7 @@ export const SERVICES: Service[] = [
     "keyword": "whatsapp ai chatbot for business uae",
     "title": "WhatsApp AI Chatbot for Business in the UAE | Techsight Innovations",
     "h1": "WhatsApp AI chatbot for business in the UAE",
-    "description": "Add a WhatsApp AI chatbot to your UAE business: instant replies, lead qualification, booking and human handover, set up by Techsight Innovations in Sharjah.",
+    "description": "Add a WhatsApp AI chatbot to your UAE business: instant replies, lead qualification, booking and human handover, set up by Techsight Innovations in the UAE.",
     "intro": "A WhatsApp AI chatbot answers enquiries in seconds, qualifies leads with your questions, books calls or viewings, and hands over to your team when a human is needed. Techsight sets it up on the WhatsApp Business Platform and connects it to your CRM or spreadsheet.",
     "points": [
       "Instant first reply, 24/7, on WhatsApp and your website",
@@ -62,7 +62,7 @@ export const SERVICES: Service[] = [
     "keyword": "microsoft 365 migration dubai uae",
     "title": "Microsoft 365 Migration in Dubai & UAE | Techsight Innovations",
     "h1": "Microsoft 365 migration in Dubai and the UAE",
-    "description": "Microsoft 365 migration for UAE SMEs: email, files and Teams moved safely, with SPF, DKIM, DMARC and MFA security setup by Techsight Innovations, Sharjah.",
+    "description": "Microsoft 365 migration for UAE SMEs: email, files and Teams moved safely, with SPF, DKIM, DMARC and MFA security setup by Techsight Innovations in the UAE.",
     "intro": "Techsight migrates small companies in Dubai, Sharjah and across the UAE to Microsoft 365: mailboxes, files, Teams and SharePoint, with SPF, DKIM, DMARC and multi-factor authentication configured so email lands in inboxes, not spam.",
     "points": [
       "Mailbox and file migration from Google Workspace, Zoho or legacy email",
@@ -90,7 +90,7 @@ export const SERVICES: Service[] = [
     "keyword": "ai training for employees uae",
     "title": "AI Training for Employees in the UAE | Techsight Innovations",
     "h1": "AI training for employees in the UAE",
-    "description": "Practical AI training for UAE SME teams: ChatGPT and Microsoft Copilot skills, safe-use policies and role-based workshops by Techsight Innovations, Sharjah.",
+    "description": "Practical AI training for UAE SME teams: ChatGPT and Microsoft Copilot skills, safe-use policies and role-based workshops by Techsight Innovations in the UAE.",
     "intro": "Techsight trains UAE SME teams to use ChatGPT, Microsoft Copilot and AI automation safely in their real jobs: sales, admin, operations and management, with clear data-handling rules and prompts they keep using after the workshop.",
     "points": [
       "Role-based workshops for sales, admin, operations and leadership",
@@ -144,8 +144,8 @@ export const SERVICES: Service[] = [
   {
     "slug": "cctv-installation-uae",
     "keyword": "cctv installation sharjah uae",
-    "title": "CCTV Installation in Sharjah & UAE | Techsight Innovations",
-    "h1": "CCTV installation in Sharjah and the UAE",
+    "title": "CCTV Installation in UAE | Techsight Innovations",
+    "h1": "CCTV installation in the UAE",
     "description": "CCTV installation for UAE offices, shops and warehouses: camera planning, NVR storage sizing, remote viewing and network setup by Techsight Innovations.",
     "intro": "Techsight designs and installs CCTV for offices, retail and warehouses in Sharjah and across the UAE: the right cameras in the right places, enough NVR storage for your retention period, and secure remote viewing on your phone.",
     "points": [
@@ -174,7 +174,7 @@ export const SERVICES: Service[] = [
     "keyword": "new office it setup uae",
     "title": "New Office IT Setup in the UAE | Techsight Innovations",
     "h1": "New office IT setup in the UAE",
-    "description": "Complete new office IT setup in Sharjah and Dubai: network, Wi-Fi, firewall, Microsoft 365, CCTV and backup, delivered by one senior team, Techsight Innovations.",
+    "description": "Complete new office IT setup in the UAE: network, Wi-Fi, firewall, Microsoft 365, CCTV and backup, delivered by one senior team, Techsight Innovations.",
     "intro": "Opening or moving office in the UAE? Techsight sets up the full stack in one project: internet and firewall, structured network and Wi-Fi, Microsoft 365 email, CCTV, backup and staff accounts, ready for day one.",
     "points": [
       "Firewall, UniFi network and office Wi-Fi design and installation",
