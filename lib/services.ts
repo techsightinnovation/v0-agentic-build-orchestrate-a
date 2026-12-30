@@ -87,16 +87,17 @@ export const SERVICES: Service[] = [
   },
   {
     "slug": "ai-training-uae",
-    "keyword": "ai training for employees uae",
+    "keyword": "ai training for employees uae employee ai adoption software adoption training",
     "title": "AI Training for Employees in the UAE | Techsight Innovations",
     "h1": "AI training for employees in the UAE",
-    "description": "Practical AI training for UAE SME teams: ChatGPT and Microsoft Copilot skills, safe-use policies and role-based workshops by Techsight Innovations in the UAE.",
+    "description": "AI training and employee AI adoption for UAE SME teams: ChatGPT and Microsoft Copilot skills, software adoption training, safe-use policies and role-based workshops.",
     "intro": "Techsight trains UAE SME teams to use ChatGPT, Microsoft Copilot and AI automation safely in their real jobs: sales, admin, operations and management, with clear data-handling rules and prompts they keep using after the workshop.",
     "points": [
       "Role-based workshops for sales, admin, operations and leadership",
       "ChatGPT and Microsoft Copilot hands-on practice with your documents",
       "Safe-use policy: what staff may and may not put into AI tools",
-      "Prompt libraries and follow-up clinics after training"
+      "Prompt libraries, adoption clinics and follow-up after training",
+      "Software onboarding for new hires and new tools, in the flow of work"
     ],
     "faqs": [
       {
@@ -251,6 +252,25 @@ export const SERVICES: Service[] = [
         "q": "Where can I try PDFOffice?",
         "a": "Free tools are live at pdfoffice.techsightinnovation.com with no sign-up."
       }
+    ]
+  }  ,
+  {
+    "slug": "digital-adoption-uae",
+    "keyword": "digital adoption small business uae employee ai adoption software adoption",
+    "title": "Digital Adoption for Small Business in the UAE | Techsight Innovations",
+    "h1": "Digital adoption support for UAE small business",
+    "description": "Digital adoption as a service for UAE SMEs: employee AI adoption, Microsoft 365 and software adoption training, onboarding support and change management by Techsight Innovations.",
+    "intro": "Buying software is easy; getting every employee to use it well is the hard part. Techsight helps UAE small businesses with digital adoption: AI and Microsoft 365 rollout training, software onboarding for new hires, adoption clinics and simple usage checks, so tools you pay for actually get used. We are a service team, not enterprise digital adoption platform software.",
+    "points": [
+      "Employee AI adoption: ChatGPT and Copilot training by role, with safe-use policy",
+      "Microsoft 365 adoption after migration: Teams, SharePoint, OneDrive habits that stick",
+      "Software onboarding for new hires and new systems, shorter time to productivity",
+      "Change management for AI rollout: champions, clinics and follow-up support"
+    ],
+    "faqs": [
+      {"q": "What is digital adoption for a small business?","a": "Digital adoption means employees actually use new software and AI tools correctly in daily work, not just that licences were bought. For SMEs it is training, onboarding, clear processes and follow-up support."},
+      {"q": "How is this different from a digital adoption platform like WalkMe?","a": "WalkMe is enterprise in-app guidance software. Techsight is a senior service team for SMEs: we train your people, set up AI and Microsoft 365 properly, and support adoption. We do not sell overlay guidance software."},
+      {"q": "How do we prove AI ROI in a small company?","a": "Pick one workflow, measure time or leads before and after, and review adoption monthly. Techsight starts with an AI readiness audit and a 30-day roadmap with measurable first wins."}
     ]
   }
 ]
