@@ -272,7 +272,45 @@ export const SERVICES: Service[] = [
       {"q": "How is this different from a digital adoption platform like WalkMe?","a": "WalkMe is enterprise in-app guidance software. Techsight is a senior service team for SMEs: we train your people, set up AI and Microsoft 365 properly, and support adoption. We do not sell overlay guidance software."},
       {"q": "How do we prove AI ROI in a small company?","a": "Pick one workflow, measure time or leads before and after, and review adoption monthly. Techsight starts with an AI readiness audit and a 30-day roadmap with measurable first wins."}
     ]
+  },
+  {
+    "slug": "e-invoicing-uae",
+    "keyword": "uae e-invoicing for smes e-invoicing readiness uae",
+    "title": "UAE E-Invoicing for SMEs \u2014 Readiness & Integration Help | Techsight",
+    "h1": "UAE e-invoicing readiness for SMEs",
+    "description": "UAE e-invoicing readiness for SMEs: clean invoice and customer data, choose an Accredited Service Provider, and connect your accounting or ERP system before the 31 March 2027 ASP deadline. IT integration help from Techsight Innovations.",
+    "intro": "UAE e-invoicing is becoming mandatory in phases: businesses with annual revenue of AED 50 million or more implement from 1 January 2027, and businesses below AED 50 million must appoint an Accredited Service Provider (ASP) by 31 March 2027 and implement from 1 July 2027, under Ministerial Decision No. 244 of 2025 as amended. Techsight helps UAE SMEs get their systems ready: invoice data, customer records, and the connection between your accounting or ERP software and your chosen ASP. Techsight is not an ASP and does not give tax advice \u2014 we do the IT readiness and integration work alongside your accountant and ASP.",
+    "points": [
+      "Readiness audit: invoicing workflow, accounting/ERP system, customer and supplier master data",
+      "Data clean-up plan: legal names, addresses and Tax Registration Numbers your e-invoices will need",
+      "ASP selection support: compare accredited providers against your system, volume and budget",
+      "Integration help: connect accounting or ERP software to your ASP and test before go-live",
+      "Staff process update: who issues, checks and archives e-invoices once you are live"
+    ],
+    "faqs": [
+      {
+        "q": "When does UAE e-invoicing become mandatory for a small business?",
+        "a": "Businesses with annual revenue below AED 50 million must appoint an Accredited Service Provider by 31 March 2027 and implement e-invoicing from 1 July 2027. Businesses at AED 50 million or more implement from 1 January 2027. Dates are from Ministerial Decision No. 244 of 2025 as amended; confirm current rules with the Ministry of Finance and FTA."
+      },
+      {
+        "q": "Does e-invoicing apply if my business is not VAT-registered?",
+        "a": "Ministry of Finance guidance says electronic invoicing is mandatory for persons conducting business in the UAE regardless of VAT registration status, unless a specific exclusion applies. Your accountant can confirm how the exclusions apply to your transactions."
+      },
+      {
+        "q": "Is Techsight an Accredited Service Provider (ASP)?",
+        "a": "No. Techsight is not an ASP and does not issue e-invoices on your behalf. We help you prepare your data and systems, choose an accredited provider, and integrate your accounting or ERP software with that provider."
+      },
+      {
+        "q": "What should an SME do first to prepare for UAE e-invoicing?",
+        "a": "Confirm your phase and deadline, clean customer and supplier master data (legal name, address, TRN), check whether your accounting software can connect to an ASP, then shortlist accredited providers early enough to test before your go-live date."
+      },
+      {
+        "q": "How does Techsight charge for e-invoicing readiness help?",
+        "a": "Start with a fixed-scope readiness audit (100% upfront in January terms), then integration work is quoted fixed before it begins, so you know the total in advance."
+      }
+    ]
   }
+
 ]
 
 export const serviceBySlug = (slug: string) => SERVICES.find((s) => s.slug === slug)!

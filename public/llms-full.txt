@@ -189,6 +189,18 @@ Branded Cloud is AED 4,900 setup plus AED 1,900 per year. Self-Hosted is AED 12,
 
 Free tools are live at pdfoffice.techsightinnovation.com with no sign-up.
 
+## UAE e-invoicing readiness for SMEs
+
+UAE e-invoicing is mandatory in phases under Ministerial Decision No. 244 of 2025 as amended: revenue of AED 50 million or more implements from 1 January 2027; below AED 50 million, appoint an Accredited Service Provider (ASP) by 31 March 2027 and implement from 1 July 2027. Techsight Innovations helps UAE SMEs with readiness: invoice workflow and master-data clean-up, ASP selection support, and connecting accounting or ERP software to the chosen ASP. Techsight is not an ASP and does not give tax advice.
+
+### When does UAE e-invoicing become mandatory for a small business?
+
+Below AED 50 million revenue: appoint an ASP by 31 March 2027, implement from 1 July 2027. Confirm current rules with the Ministry of Finance and FTA.
+
+### Is Techsight an Accredited Service Provider?
+
+No. Techsight prepares your data and systems and integrates your software with your chosen accredited provider.
+
 ## Who is Techsight Innovations?
 
 Techsight Innovations FZE LLC is a 3-person AI and IT infrastructure company in Sharjah Publishing City Free Zone, UAE. Shaikh leads with 28 years of IT infrastructure experience, Mohammed Elahi is the cybersecurity analyst, and Huma Urooj is CFO. Services: AI automation and training, Microsoft 365 migration, IT support, CCTV, office IT setup, ScrapOS ERP and PDFOffice. Contact aadnan@techsightinnovation.com or WhatsApp +971 50 482 7314.
