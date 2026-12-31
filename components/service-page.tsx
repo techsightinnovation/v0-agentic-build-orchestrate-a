@@ -64,9 +64,9 @@ export function ServicePage({ service }: { service: Service }) {
               January terms: audits and PDFOffice 100% upfront; AI implementation 60% upfront, 40% on delivery.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href={WA} className="px-5 py-3 rounded-xl bg-[#111] text-white text-sm tracking-wide">WhatsApp Techsight</a>
-              <a href={EMAIL} className="px-5 py-3 rounded-xl border border-black/15 text-sm tracking-wide">aadnan@techsightinnovation.com</a>
-              <Link href="/contact" className="px-5 py-3 rounded-xl border border-black/15 text-sm tracking-wide">Contact form</Link>
+              <a href={WA} data-track="service_whatsapp_click" data-track-service={service.slug} className="px-5 py-3 rounded-xl bg-[#111] text-white text-sm tracking-wide">WhatsApp Techsight</a>
+              <a href={EMAIL} data-track="service_email_click" data-track-service={service.slug} className="px-5 py-3 rounded-xl border border-black/15 text-sm tracking-wide">aadnan@techsightinnovation.com</a>
+              <Link href="/contact" data-track="service_contact_link_click" data-track-service={service.slug} className="px-5 py-3 rounded-xl border border-black/15 text-sm tracking-wide">Contact form</Link>
             </div>
           </div>
 

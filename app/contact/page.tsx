@@ -27,6 +27,14 @@ export default function ContactPage() {
         setError(data.error || "Something went wrong.")
         return
       }
+      // Real conversion event — fires only after the API confirms the email was
+      // accepted, never on a client error. Only the service interest is sent,
+      // never the name, email, phone or message.
+      ;(window as unknown as { gtag?: (...args: unknown[]) => void }).gtag?.(
+        "event",
+        "contact_form_submit",
+        { service: form.service || "General" }
+      )
       setSubmitted(true)
     } catch {
       setError("Network error. Please try again.")

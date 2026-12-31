@@ -126,6 +126,26 @@ export default function RootLayout({
             `,
           }}
         />
+        {/* Click tracking for funnel links: WhatsApp, email, contact-form links and every
+            BOOK ASSESSMENT / BOOK A CALL / BOOK A CONSULTATION / CONTACT US CTA. Fires a
+            GA4 event naming which link was clicked and the page it was clicked from —
+            never anything typed into the contact form itself. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              document.addEventListener('click', function (e) {
+                var t = e.target && e.target.closest && e.target.closest('[data-track]');
+                if (!t) return;
+                var detail = { page_path: location.pathname };
+                for (var i = 0; i < t.attributes.length; i++) {
+                  var a = t.attributes[i];
+                  if (a.name.indexOf('data-track-') === 0) detail[a.name.slice(11)] = a.value;
+                }
+                window.gtag && window.gtag('event', t.getAttribute('data-track'), detail);
+              });
+            `,
+          }}
+        />
       </head>
       <body className={`font-sans antialiased`}>
         {children}

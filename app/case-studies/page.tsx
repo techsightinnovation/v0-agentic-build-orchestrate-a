@@ -152,6 +152,8 @@ export default function CaseStudiesPage() {
             </p>
             <Link
               href="/contact"
+              data-track="book_consultation_click"
+              data-track-source="case_studies_cta"
               className="inline-block px-10 py-3.5 bg-[#111] text-white text-sm rounded-xl hover:bg-[#333] transition-colors tracking-widest font-medium"
             >
               BOOK A CONSULTATION

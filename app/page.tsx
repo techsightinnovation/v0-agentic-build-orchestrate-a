@@ -584,6 +584,8 @@ export default function AgenticPage() {
                 </ul>
                 <Link
                   href="/contact"
+                  data-track="pricing_cta_click"
+                  data-track-plan={plan.name}
                   className={`block w-full text-center py-3 rounded-xl text-sm tracking-widest transition-all duration-200 ${
                     plan.highlight
                       ? "bg-[#111] text-white hover:bg-[#333]"
@@ -634,6 +636,8 @@ export default function AgenticPage() {
           </p>
           <Link
             href="/contact"
+            data-track="book_consultation_click"
+            data-track-source="homepage_cta"
             className="inline-flex items-center px-10 py-3.5 bg-[#111] text-white text-sm rounded-xl hover:bg-[#333] transition-colors tracking-widest font-medium"
           >
             BOOK A CONSULTATION
